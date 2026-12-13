@@ -1,0 +1,4 @@
+stock_status,inventory_records,total_stock
+Low Stock,44679,510775.0
+In Stock,404036,44612923.0
+Out of Stock,2274,0.0

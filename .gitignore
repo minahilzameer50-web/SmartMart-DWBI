@@ -27,3 +27,7 @@ env/
 
 # VS Code settings
 .vscode/
+
+
+# Allow summarized dashboard data
+!data/*.csv
